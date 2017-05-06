@@ -1,5 +1,5 @@
 ### Scroll Lock
-- 스크롤이 지맘대로 일 때 확인 (scrollVertical/Horizontal)
+- scrollVertical/Horizontal
 ```
 pageBox = new PageComponent
 	width: Screen.width
@@ -9,8 +9,9 @@ pageBox = new PageComponent
 	directionLock: true
 ```
 
-- 스크롤이 지맘대로 일 때 확인 (diretionLock)
+- diretionLock
 ```
+# 스크롤이 지맘대로 일 때 확인 
 myScroll = new ScrollComponent
 myPage = new PageComponent
   superLayer: myScroll 
