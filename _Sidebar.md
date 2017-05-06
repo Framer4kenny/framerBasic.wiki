@@ -5,4 +5,5 @@
    * [Animation](https://github.com/Framer4kenny/framerBasic/wiki/Animation)
 * Array
    * [Array](https://github.com/Framer4kenny/framerBasic/wiki/Arrary)
-
+* Font
+   * [Font](https://github.com/Framer4kenny/framerBasic/wiki/Font)
