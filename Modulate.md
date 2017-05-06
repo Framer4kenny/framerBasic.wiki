@@ -7,7 +7,7 @@ scroll.onMove ->
 	sketch.banner.y = Utils.modulate(scroll.scrollY, [0,500],[635,685],true)  
 ```
 
-- Modulate 활용, 속도 조절
+- Modulate 활용, 속도 조절 #1 (세로 슬라이드)
 ```
 slow = new Layer
 	backgroundColor: "rgba(128,0,0,1)"
@@ -27,6 +27,42 @@ drag.draggable.horizontal = false
 drag.onMove ->
 	slow.y = Utils.modulate(drag.y, [0, Screen.height], [0, Screen.height/2])
 	fast.y = Utils.modulate(drag.y, [0, Screen.height], [0, Screen.height*2])
+```
+
+- Modulate 활용, 속도조절 #2 (가로 슬라이드)
+```
+BG = new BackgroundLayer
+	backgroundColor: "black"
+	
+container = new Layer
+	height: 100
+	width: 500
+	x: 100 
+	y: Align.center
+	backgroundColor: "blue"
+
+thumb01 = new Layer
+	x: 100
+	y: Align.center
+	height: 100
+	width: 100
+	backgroundColor: "aqua"
+print thumb01.x
+	
+thumb02 = new Layer
+	x: Align.center
+	y: Screen.height/2 + 100
+	height: 100
+	width: 100
+	backgroundColor: "orange"
+
+thumb01.draggable.enabled = true
+thumb01.draggable.vertical = false
+thumb01.draggable.overdrag = false
+thumb01.draggable.constraints = container.frame
+
+thumb01.onMove (event, layer) ->
+	thumb02.rotation = Utils.modulate(thumb01.x,[100,500],[0,45],true)
 ```
 
 - Modulate 활용, 컬러 변경
