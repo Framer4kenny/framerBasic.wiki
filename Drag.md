@@ -4,6 +4,9 @@
 drag = new Layer
 drag.draggable.enabled = true
 drag.draggable.horizontal = false
+drag.draggable.overdrag = false
+#container라는 레이어 내에서만 이동 시
+drag.draggable.constraints = container.frame
 ```
 
 ### Point 확인
