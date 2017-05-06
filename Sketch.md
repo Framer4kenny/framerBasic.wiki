@@ -9,7 +9,7 @@ sketch = Framer.Importer.load("imported/tPXbanner@1x")
 # wrapping sketch content area  
 scroll = ScrollComponent.wrap(sketch.tContent)
 ```
-- ScrollComponent.wrap(), Framer.Importer.load("")
+- ScrollGrop 이름 활용, scrollHorizontal/contentInset 활용
    - 사례2)
 ```
 # Import file "scrollTest"
