@@ -3,6 +3,7 @@
    * [Scroll](https://github.com/Framer4kenny/framerBasic/wiki/Scroll)
 * Animation
    * [Animation](https://github.com/Framer4kenny/framerBasic/wiki/Animation)
+   * [Modulate](https://github.com/Framer4kenny/framerBasic/wiki/Modulate)
 * Array
    * [Array](https://github.com/Framer4kenny/framerBasic/wiki/Arrary)
 * ETC
