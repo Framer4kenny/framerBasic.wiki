@@ -20,3 +20,13 @@ myPage = new PageComponent
 myScroll.directionLock = true
 myPage.directionLock = true
 ```
+
+- mouse scroll 
+```
+ScrollBox = new ScrollComponent
+	width: Screen.width
+	height: Screen.height
+	scrollHorizontal: false
+
+ScrollBox.mouseWheelEnabled = true
+```
