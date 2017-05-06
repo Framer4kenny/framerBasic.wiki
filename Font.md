@@ -1,5 +1,5 @@
 ### Font 설정하기
-- Font 설정 (Layer, html/stile활용)
+- Font 설정 (Layer, html/style활용)
 ```
 labelTest = new Layer
 	backgroundColor: "transparent"
