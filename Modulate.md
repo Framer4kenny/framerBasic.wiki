@@ -6,3 +6,43 @@ scroll.onMove ->
 # 	print scroll.scrollY
 	sketch.banner.y = Utils.modulate(scroll.scrollY, [0,500],[635,685],true)  
 ```
+
+- Modulate 활용, 속도 조절
+```
+slow = new Layer
+	backgroundColor: "rgba(128,0,0,1)"
+	x: Align.left()
+
+fast = new Layer
+	backgroundColor: "rgba(153,153,153,1)"
+	x: Align.center()
+
+drag = new Layer
+	backgroundColor: "rgba(0,255,128,1)"
+	x: Align.right()
+	
+drag.draggable.enabled = true
+drag.draggable.horizontal = false
+
+drag.onMove ->
+	slow.y = Utils.modulate(drag.y, [0, Screen.height], [0, Screen.height/2])
+	fast.y = Utils.modulate(drag.y, [0, Screen.height], [0, Screen.height*2])
+```
+
+- Modulate 활용, 컬러 변경
+```
+layerA = new Layer
+	backgroundColor: "red"
+
+layerA.draggable.enabled = true
+
+# On move, transition its color to yellow 
+layerA.on Events.Move, (offset) ->
+
+    # Map the dragging distance to a number between 0 and 1 
+    fractions = Utils.modulate(offset.x, [0, Screen.width], [0,1], true)
+ 
+    # Mix the colors, enable the limit, transition in HUSL 
+    layerA.backgroundColor =
+        Color.mix("red", "yellow", fractions, true, "husl")
+```
