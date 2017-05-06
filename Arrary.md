@@ -1,4 +1,4 @@
-- layer.push로 배열 안에 넣기
+1. layer.push로 배열 안에 넣기
 
 ```
 layers = []
