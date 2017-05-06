@@ -1,5 +1,3 @@
-Welcome to the framerBasic wiki!
-
 - layer.push로 배열 안에 넣기
 
 ```
