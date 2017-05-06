@@ -1,7 +1,7 @@
 * Event
    * [Drag](https://github.com/Framer4kenny/framerBasic/wiki/Drag)
    * [Scroll](https://github.com/Framer4kenny/framerBasic/wiki/Scroll)
-   * [Swipe] 
+   * [Swipe](https://github.com/Framer4kenny/framerBasic/wiki/Swipe)
 * Animation
    * [Animation](https://github.com/Framer4kenny/framerBasic/wiki/Animation)
    * [Modulate](https://github.com/Framer4kenny/framerBasic/wiki/Modulate)
@@ -10,3 +10,4 @@
 * ETC
    * [Font](https://github.com/Framer4kenny/framerBasic/wiki/Font)
    * [Sketch](https://github.com/Framer4kenny/framerBasic/wiki/Sketch)
+
