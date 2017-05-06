@@ -1,4 +1,4 @@
-1. Title
+* Title
    * [subtitle 01](https://github.com/Framer4kenny/framerBasic)
    * [subtitle 02](https://github.com/Framer4kenny/framerBasic/wiki/Arrary)
 
