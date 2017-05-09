@@ -1,3 +1,10 @@
+### Drag 탄성 제거
+- momentum을 false로 -> 정확히 터치가 멈춘 지점에서 정지
+```
+nvBT.draggable.enabled = true
+nvBT.draggable.momentum = false
+```
+
 ### Drag Lock
 - Drag 방향설정 (draggable.horizontal/vertical)
 ```
