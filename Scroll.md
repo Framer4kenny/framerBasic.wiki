@@ -49,7 +49,7 @@ myScroll.directionLock = true
 myPage.directionLock = true
 ```
 
-- mouse scroll 
+### mouse scroll 
 ```
 ScrollBox = new ScrollComponent
 	width: Screen.width
