@@ -45,7 +45,7 @@ svg.animate
 ```
 
 
-* 아래는 계란후라이..ㅋ
+* 아래는 계란후라이..ㅎㅎ
 ```
 BG = new BackgroundLayer
 	backgroundColor: "gray"
