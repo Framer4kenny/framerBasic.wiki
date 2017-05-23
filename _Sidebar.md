@@ -5,6 +5,7 @@
 * Animation
    * [Animation](https://github.com/Framer4kenny/framerBasic/wiki/Animation)
    * [Modulate](https://github.com/Framer4kenny/framerBasic/wiki/Modulate)
+   * [SVG](https://github.com/Framer4kenny/framerBasic/wiki/SVG)
 * Array
    * [Array](https://github.com/Framer4kenny/framerBasic/wiki/Arrary)
 * ETC
