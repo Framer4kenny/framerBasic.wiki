@@ -23,6 +23,7 @@ layerA.states.add
 
 Utils.interval 2, ->
 	layerA.states.next()
+```
 
 - Animation Looping #1
 
