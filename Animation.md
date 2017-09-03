@@ -25,6 +25,7 @@ Utils.interval 2, ->
 	layerA.states.next()
 
 - Animation Looping #1
+
 ```
 Icon.states =
 	stateA:
@@ -37,10 +38,10 @@ Utils.interval 1, ->
 ```
 
 - Animation Looping #2
+
 ```
 Icon.animate
 	y: 370
-
 
 Icon.states =
 	stateA:
